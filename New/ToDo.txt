@@ -371,3 +371,10 @@ D:\Literat\Stat\AIelements\Using\MLMethod\XGBoost
 91. В PhysStatSolA_222_2400840.pdf окрім опису різних варіантів DLTS є пару методів,
 що базуються на ємнісних вимірюваннях (основні формули), а також огляд дефектів в 4H-SiC
 D:\Literat\Stat\method\Deep_level\DLTS_modification
+
+
+92. Нова метрика Kling-Gupta Efficiency 
+EngApplArtifIntel_133B_108213.pdf
+Там же використано підхід Averaging ensemble - середнє значення при використанні різних формул,
+але формули з різною кількістю змінних (або різні величини використовувалися як змінні)
+D:\Literat\Stat\AIelements\Using\SymbolicRegression
