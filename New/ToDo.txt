@@ -375,6 +375,10 @@ D:\Literat\Stat\method\Deep_level\DLTS_modification
 
 92. Нова метрика Kling-Gupta Efficiency 
 EngApplArtifIntel_133B_108213.pdf
-Там же використано підхід Averaging ensemble - середнє значення при використанні різних формул,
+Там же використано підхід Averaging ensemble - середнє значення при використанні різних формул (symbolic regretion),
 але формули з різною кількістю змінних (або різні величини використовувалися як змінні)
 D:\Literat\Stat\AIelements\Using\SymbolicRegression
+
+93. oArchCompMethEng_33_p6125.pdf
+Гарний огляд про суміщення MD та ML. Зокрема є інформація про роботи, де конкретно LAMMPS поєднувався з різними ML підходами.
+D:\Literat\Stat\AIelements\Using\MD_ML
