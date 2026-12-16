@@ -382,3 +382,20 @@ D:\Literat\Stat\AIelements\Using\SymbolicRegression
 93. oArchCompMethEng_33_p6125.pdf
 Гарний огляд про суміщення MD та ML. Зокрема є інформація про роботи, де конкретно LAMMPS поєднувався з різними ML підходами.
 D:\Literat\Stat\AIelements\Using\MD_ML
+
+94. oIntJFat_188_108535.pdf
+Використовується суміш SR та DNN: визначається формула і потім
+у функції втрат при тренуванні DNN ще один доданок, пов'язаний з 
+невідповідністю між прогнозом нейронної мережі та формулою.
+Тут же непоганий варіант попередньої обробки (зменшення кількості) ознак:
+використовуючи SHAP визначається важливість ознак і потім використовується підхід
+Recursive Feature Elimination (RFE, послідовного зменшення ознак). Крім того використовується 
+Pearson correlation coefficient analysis для визначення того набору ознак, які найбільш незалежні між собою
+D:\Literat\Stat\AIelements\Using\SymbolicRegression
+
+95. JAP_140_143102.pdf
+показано, що в одного класу hot carrier SC (valley photovoltaic)
+ВАХ мають бути S-shaped
+D:\Literat\Stat\IVchar\PN\SC\SC_type\HotCarrierSC
+
+
