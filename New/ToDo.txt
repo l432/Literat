@@ -398,4 +398,8 @@ D:\Literat\Stat\AIelements\Using\SymbolicRegression
 ВАХ мають бути S-shaped
 D:\Literat\Stat\IVchar\PN\SC\SC_type\HotCarrierSC
 
+96. SolEner_287_113251.pdf
+використовую SCAPS + ML (передбачення параметрів SC)
+D:\Literat\Stat\AIelements\Using\PV
+
 
